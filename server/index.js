@@ -7,7 +7,7 @@ import quoteRoute from "./routes/quote.js";
 
 console.log("GROQ KEY:", process.env.GROQ_API_KEY);
 
-const app = express();AC
+const app = express();
 app.use(cors());
 app.use(express.json());
 

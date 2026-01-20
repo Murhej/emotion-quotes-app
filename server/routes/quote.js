@@ -4,6 +4,8 @@ import OpenAI from "openai";
 const router = express.Router();
 
 router.post("/", async (req, res) => {
+  console.log("Incoming body:", req.body);
+
   const { reason } = req.body;
 
   try {
